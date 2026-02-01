@@ -1,9 +1,5 @@
 ---
-layout: single
-title: "我的第一篇真实博客"
-date: 2026-01-31 16:00:00 +0800
----
-layout: single
+layout: post
 title: "我的第一篇真实博客"
 date: 2026-01-31 16:00:00 +0800
 categories: [技术笔记]
@@ -24,3 +20,6 @@ toc: true
 ## 代码高亮示例
 
 Chirpy 使用 Rouge 进行语法高亮：
+  ```python
+  print("Hello, Chirpy!")
+  ```

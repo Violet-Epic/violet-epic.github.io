@@ -1,0 +1,28 @@
+---
+---
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+body {
+  background-image: url('/assets/img/bg.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+#main-wrapper {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+//[data-mode="dark"] body {
+//  background-image: url('/aserts/img/bg-dark.png');
+[data-mode="dark"] #main-wrapper {
+  background-color: rgba(27, 27, 30, 0.9);
+}
